@@ -1,12 +1,32 @@
 # Entanglement bootstrap on the fuzzy sphere: structure constants from the ground state
 
-Code and data for the Letter *Structure constants in conformal field theories from entanglement bootstrap*.
+Code and data for the Letter *Structure constants in conformal field theories from entanglement bootstrap*,
+[arXiv:2612.29315](https://arxiv.org/abs/2612.29315).
 
 The method rebuilds the dilatation operator of a CFT from the rotation-averaged modular Hamiltonians
 K = −log ρ of polar caps of a single ground state on the fuzzy sphere. Two schemes, C and G, combine three caps
 with geometric weights; scheme F uses the full modular Hamiltonian K_A − K_Ā. Low-lying states come from density
 modes acting on the ground state. OPE coefficients then follow from matrix elements between these reconstructed
 states, and every estimate is compared with the eigenstates of the microscopic Hamiltonian H.
+
+## Citation
+
+If you use this code or data, please cite
+
+> J. Naskar, *Structure constants in conformal field theories from entanglement bootstrap*,
+> [arXiv:2612.29315](https://arxiv.org/abs/2612.29315) [hep-th].
+
+```bibtex
+@article{Naskar:2612.29315,
+    author = "Naskar, Joydeep",
+    title = "{Structure constants in conformal field theories from entanglement bootstrap}",
+    eprint = "2612.29315",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-th",
+    month = "12",
+    year = "2026"
+}
+```
 
 ## Layout
 
