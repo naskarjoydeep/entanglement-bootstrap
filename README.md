@@ -1,6 +1,6 @@
 # Entanglement bootstrap on the fuzzy sphere: structure constants from the ground state
 
-Code and data for the Letter *Structure constants in conformal field theories from entanglement bootstrap*,
+Code and data for the paper titled *Structure constants in conformal field theories from entanglement bootstrap*,
 [arXiv:2612.29315](https://arxiv.org/abs/2612.29315).
 
 The method rebuilds the dilatation operator of a CFT from the rotation-averaged modular Hamiltonians
