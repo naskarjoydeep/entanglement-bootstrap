@@ -17,7 +17,7 @@ If you use this code or data, please cite
 > [arXiv:2612.29315](https://arxiv.org/abs/2612.29315) [hep-th].
 
 ```bibtex
-@article{Naskar:2612.29315,
+@article{Naskar:2026sub,
     author = "Naskar, Joydeep",
     title = "{Structure constants in conformal field theories from entanglement bootstrap}",
     eprint = "2612.29315",
